@@ -11,4 +11,4 @@ Since one year, a new event called Webinar3D is co-organized with the Prospectiv
   * Sidonie Christophe (LASTIG, Saint-Mandé)
   * Marlène Villanova-Oliver (LIG, CNRS UMR 5217, Grenoble)
 
-More information on this webinar 3D may be found in the right menu. It is organized during lunch time each thursday (12h30-13h30) of pair month. 
+More information on this webinar 3D may be found in the right menu. It is organized during lunch time each thursday (12h30-13h30) of pair month (e.g. february, April, june, ...). Do not hesitate to contact us if you want more information.
