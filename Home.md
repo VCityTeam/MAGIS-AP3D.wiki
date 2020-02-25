@@ -7,7 +7,8 @@ This prospective action is lead by :
 
 More information may be found in the related topic meetings (see the menu in the right part of this page).
 
-Since One year, a new event is co-organized with the Prospective action on [Geo-Visualization and Cognition](http://gdr-magis.imag.fr/actions-prospectives/geo-visualisation-cognition/) lead by:
+Since one year, a new event called Webinar3D is co-organized with the Prospective action on [Geo-Visualization and Cognition](http://gdr-magis.imag.fr/actions-prospectives/geo-visualisation-cognition/) lead by:
   * Sidonie Christophe (LASTIG, Saint-Mandé)
   * Marlène Villanova-Oliver (LIG, CNRS UMR 5217, Grenoble)
 
+More information on this webinar 3D may be found in the right menu. It is organized during lunch time each thursday (12h30-13h30) of pair month. 
